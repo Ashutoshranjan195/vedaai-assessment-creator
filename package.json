@@ -1,0 +1,23 @@
+{
+  "name": "vedaai-assessment-creator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "VedaAI - AI Assessment Creator monorepo (Next.js + Express + BullMQ + Puppeteer)",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r --parallel dev",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18.18.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@9.15.1"
+}
